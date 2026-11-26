@@ -40,7 +40,7 @@
         })"
         x-on:keydown.window="shortcut($event)"
         x-on:bill-paid.window="onBillPaid($event.detail)"
-        class="grid grid-cols-1 gap-6 xl:grid-cols-[1fr_400px]">
+        class="grid grid-cols-1 gap-6 lg:grid-cols-[1fr_360px] xl:grid-cols-[1fr_400px]">
 
         {{-- ================= KIRI: cari, kategori, barang ================= --}}
         <div class="flex min-w-0 flex-col gap-4">
@@ -95,7 +95,7 @@
             </div>
 
             {{-- Barang --}}
-            <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 2xl:grid-cols-4">
+            <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
                 <template x-for="item in filtered" :key="item.id">
                     <div role="button" tabindex="0" x-on:click="add(item)" x-on:keydown.enter="add(item)"
                         class="relative flex cursor-pointer flex-col gap-1 overflow-hidden rounded-xl border-2 p-3 transition hover:-translate-y-0.5 hover:shadow-theme-md"
@@ -167,7 +167,7 @@
         {{-- ================= KANAN: pesanan ================= --}}
         {{-- Panel setinggi layar. Bila tidak muat (layar pendek / zoom in) seluruh panel bisa di-scroll,
              dan tombol simpan tetap menempel di bawah (sticky) agar selalu terlihat. --}}
-        <div class="custom-scrollbar flex min-w-0 flex-col self-start overflow-hidden rounded-2xl border border-gray-200 bg-white xl:sticky xl:top-24 xl:max-h-[calc(100vh-7rem)] xl:overflow-y-auto dark:border-gray-800 dark:bg-white/3">
+        <div class="custom-scrollbar flex min-w-0 flex-col self-start overflow-hidden rounded-2xl border border-gray-200 bg-white lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto dark:border-gray-800 dark:bg-white/3">
             <div class="flex shrink-0 flex-col gap-3 border-b border-gray-100 p-5 dark:border-gray-800">
                 <div class="flex items-start justify-between gap-3">
                     <div>
